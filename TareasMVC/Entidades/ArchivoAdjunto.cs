@@ -1,0 +1,20 @@
+﻿using System.ComponentModel.DataAnnotations;
+
+namespace TareasMVC.Entidades
+{
+    public class ArchivoAdjunto
+    {
+        public int Id { get; set; }
+        public int TareaId { get; set; }
+        [StringLength(250)]
+        [Required]
+        public string Titulo { get; set; }
+        public string Descripcion { get; set; }
+        public string Url { get; set; }
+        public int Orden { get; set; }
+        public DateTime FechaCreacion { get; set; }
+        public List<Paso> Pasos { get; set; }
+        public List<ArchivoAdjunto> ArchivosAdjuntos { get; set; }
+        public Tarea Tarea { get; set; }
+    }
+}
